@@ -1,0 +1,2 @@
+# geradorexeoficial
+Gera arquivo EXE 
